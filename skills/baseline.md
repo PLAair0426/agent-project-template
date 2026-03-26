@@ -18,12 +18,13 @@
 2. 推进文档流水线
 3. 安全同步模板升级
 
-并提供一个总入口 Skill 做统一路由。
+并提供统一入口 Skill 做跨系统路由。
 
 ## 2. Baseline 范围
 
 ### 核心 Skill
 
+- `unified-project-agent/`
 - `manage-agent-project-template/`
 - `bootstrap-agent-project-template/`
 - `run-project-document-pipeline/`

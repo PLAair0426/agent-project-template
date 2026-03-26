@@ -15,6 +15,24 @@
 
 ## 2. Skill 清单
 
+### `unified-project-agent`
+
+定位：
+
+- 统一入口 / 跨系统路由 Skill
+
+适用场景：
+
+- 用户想只使用一个入口来驱动模板初始化、文档流水线、模板同步与后续软件交付
+- 请求同时跨越模板工作流和 `superpowers` 驱动的软件交付工作流
+
+主要职责：
+
+- 判断任务属于 `template`、`superpowers` 或 `mixed`
+- 在模板任务上路由到模板后端 Skill
+- 在编码、调试、测试、评审任务上路由到 `$using-superpowers`
+- 在混合任务上先完成模板步骤，再交给 `superpowers`
+
 ### `manage-agent-project-template`
 
 定位：
@@ -99,8 +117,8 @@
 
 ### 复杂混合请求
 
-1. `$manage-agent-project-template`
-2. 由总入口 Skill 路由到具体子 Skill
+1. `$unified-project-agent`
+2. 如仍属于纯模板域内任务，再由它路由到 `$manage-agent-project-template` 或其它模板子 Skill
 
 ## 4. 输入与输出边界
 

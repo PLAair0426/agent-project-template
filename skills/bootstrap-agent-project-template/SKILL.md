@@ -1,6 +1,6 @@
 ---
 name: bootstrap-agent-project-template
-description: Bootstrap a new profile-driven AI/Agent project workspace. Use when users want to initialize a reusable project skeleton, choose a template profile, prepare template config, or create a new workspace with manifest, profiles, prompts, commands, docs, and template state.
+description: Bootstrap a new profile-driven AI/Agent project workspace when the task is already clearly about template initialization, profile selection, or template config preparation. Prefer $unified-project-agent as the default user-facing entrypoint when the request may continue into planning or implementation with `superpowers`.
 ---
 
 # Bootstrap Agent Project Template
@@ -8,6 +8,8 @@ description: Bootstrap a new profile-driven AI/Agent project workspace. Use when
 ## Overview
 
 Use this skill to create a new project workspace from a reusable AI / Agent template.
+
+Prefer `$unified-project-agent` for mixed requests that start with template setup and then continue into software delivery.
 
 It is specifically for initialization, not for syncing an existing workspace and not for writing business-specific PRD or Spec content.
 

@@ -1,6 +1,6 @@
 ---
 name: manage-agent-project-template
-description: Coordinate a profile-driven AI/Agent project template workflow. Use when users need a top-level router for template operations across bootstrap, document pipeline, and sync/upgrade tasks, or when the task spans more than one of those modes.
+description: Coordinate a profile-driven AI/Agent project template workflow when the request is already clearly about template bootstrap, document pipeline, or sync/upgrade. Prefer $unified-project-agent as the default user-facing entrypoint when the request may overlap with software delivery or `superpowers`.
 ---
 
 # Manage Agent Project Template
@@ -8,6 +8,8 @@ description: Coordinate a profile-driven AI/Agent project template workflow. Use
 ## Overview
 
 Use this skill as the top-level router for a reusable AI / Agent project template with clear separation between raw inputs, generated drafts, formal documents, reusable skills, and project-level specification.
+
+Prefer `$unified-project-agent` when the user wants one combined workflow that may continue into planning, implementation, debugging, testing, or review through `superpowers`.
 
 It coordinates three recurring tasks:
 

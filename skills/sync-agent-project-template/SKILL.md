@@ -1,6 +1,6 @@
 ---
 name: sync-agent-project-template
-description: Safely preview and sync template upgrades into an existing AI/Agent project workspace. Use when users want to read template state, inspect managed files, run a dry-run sync, refresh config-driven variables, or apply scaffold updates without overwriting raw materials and formal business docs by default.
+description: Safely preview and sync template upgrades into an existing AI/Agent project workspace when the request is already clearly about template maintenance. Prefer $unified-project-agent as the default user-facing entrypoint when the task may overlap with broader project delivery workflows or `superpowers`.
 ---
 
 # Sync Agent Project Template
@@ -8,6 +8,8 @@ description: Safely preview and sync template upgrades into an existing AI/Agent
 ## Overview
 
 Use this skill to upgrade an existing project workspace from the template source safely.
+
+Prefer `$unified-project-agent` when the user wants one combined workflow that includes template maintenance plus planning, implementation, debugging, testing, or review.
 
 It is specifically for template maintenance after initialization.
 

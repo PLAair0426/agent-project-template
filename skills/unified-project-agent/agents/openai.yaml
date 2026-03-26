@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unified Project Agent"
+  short_description: "Single entrypoint for template plus superpowers workflows"
+  default_prompt: "Use $unified-project-agent when the user wants one unified workflow across template bootstrap, document pipeline, sync, and superpowers-based software delivery."

@@ -1,6 +1,6 @@
 ---
 name: run-project-document-pipeline
-description: Run the PRD to Spec to execution-document workflow for a template-based AI/Agent project. Use when users want to turn raw materials into structured project docs, follow the correct document order, keep drafts in generated and formal versions in docs, and avoid mixing business facts with template rules.
+description: Run the PRD to Spec to execution-document workflow for a template-based AI/Agent project when the request is already clearly about the template document pipeline. Prefer $unified-project-agent as the default user-facing entrypoint when the request may also continue into coding, testing, or review through `superpowers`.
 ---
 
 # Run Project Document Pipeline
@@ -8,6 +8,8 @@ description: Run the PRD to Spec to execution-document workflow for a template-b
 ## Overview
 
 Use this skill to drive the formal document workflow in the correct order:
+
+Prefer `$unified-project-agent` for mixed requests that combine template document generation with later implementation work.
 
 1. PRD
 2. Spec
